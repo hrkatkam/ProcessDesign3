@@ -1,0 +1,7 @@
+{
+  "ssd": {"capacity": 320, "latency": 7},
+  "dram": {"capacity": 96, "latency": 4},
+  "l3": {"capacity": 28, "latency": 3},
+  "l2": {"capacity": 12, "latency": 2},
+  "l1": {"capacity": 5, "latency": 1}
+}
